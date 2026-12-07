@@ -132,11 +132,11 @@ export default function ContactPage() {
 
             <figure className="relative min-h-80 grow overflow-hidden rounded-4xl bg-sand">
               <Image
-                src="/images/dropper-cream.jpg"
+                src="/images/planner-navy.jpg"
                 alt=""
                 fill
                 sizes="(max-width: 1024px) 100vw, 40vw"
-                className="object-cover"
+                className="object-cover object-top"
               />
               <span className="absolute inset-0 bg-linear-to-t from-foreground/80 via-foreground/20 to-transparent" />
               <figcaption className="absolute inset-x-0 bottom-0 p-6 font-display text-2xl leading-snug text-pretty text-white sm:p-8">

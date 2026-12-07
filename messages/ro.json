@@ -11,7 +11,7 @@
   },
   "home": {
     "hero": {
-      "tagline": "Etichete, genți pentru uleiuri esențiale, flyere, stickere auto și produse personalizate care răspândesc dragoste și fericire",
+      "tagline": "Etichete, flyere, stickere auto și produse personalizate care răspândesc dragoste și fericire",
       "eyebrow": "Etichete, flyere și printuri personalizate",
       "heading": "Detalii mici care răspândesc <accent>dragoste și bucurie</accent>",
       "exploreCollection": "Explorează colecția",
@@ -224,7 +224,7 @@
         "heading": "Povestea noastră",
         "p1": "Love Joy Happiness a luat naștere în 2025 din dorința de a aduce culoare și personalitate în viața oamenilor prin creații unice și personalizate. Totul a început cu o imprimantă și o idee simplă: să transformăm viziunea clienților în realitate.",
         "lead": "Totul a început cu o imprimantă și o idee simplă: să transformăm viziunea clienților în realitate.",
-        "imageAlt": "Produsele noastre - etichete, uleiuri esențiale și personalizări"
+        "imageAlt": "Produsele noastre personalizate"
       },
       "timeline": {
         "heading": "Cum am crescut",
@@ -517,7 +517,7 @@
       "keywords": "autocolante, bannere, produse, dragoste, bucurie, fericire, e-commerce"
     },
     "home": { "title": "Love Joy Happiness | Acasă", "description": "Descoperă colecția noastră de produse personalizate care aduc dragoste, bucurie și fericire în viața ta." },
-    "products": { "title": "Produse | Love Joy Happiness", "description": "Răsfoiește toate produsele noastre personalizate: autocolante, etichete, flyere, genți, accesorii pentru uleiuri esențiale și multe altele." },
+    "products": { "title": "Produse | Love Joy Happiness", "description": "Răsfoiește toate produsele noastre personalizate: autocolante, etichete, flyere, accesorii pentru uleiuri esențiale și multe altele." },
     "about": { "title": "Despre Noi | Love Joy Happiness", "description": "Află povestea Love Joy Happiness — misiunea noastră de a aduce culoare și fericire în viața ta prin produse personalizate." },
     "contact": { "title": "Contact | Love Joy Happiness", "description": "Contactează echipa Love Joy Happiness pentru întrebări, comenzi personalizate sau colaborări." },
     "cart": { "title": "Coșul tău | Love Joy Happiness", "description": "Vezi produsele din coșul tău de cumpărături și finalizează comanda." },

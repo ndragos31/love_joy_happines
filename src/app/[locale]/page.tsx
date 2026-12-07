@@ -146,7 +146,7 @@ function StorySection() {
         <div className="relative mx-auto w-full max-w-md lg:col-span-5 lg:max-w-none">
           <div className="relative aspect-4/5 overflow-hidden rounded-4xl shadow-lift">
             <Image
-              src="/aboutus.jpeg"
+              src="/images/label-sheet.jpg"
               alt={about("story.imageAlt")}
               fill
               sizes="(max-width: 1024px) 90vw, 40vw"

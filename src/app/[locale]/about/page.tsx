@@ -60,7 +60,7 @@ function PhotoMosaic() {
     <div className="container-custom grid grid-cols-2 gap-3 md:h-105 md:grid-cols-[1fr_1.6fr_1fr] md:gap-4">
       <div className="relative aspect-4/5 overflow-hidden rounded-4xl bg-sand md:aspect-auto">
         <Image
-          src="/aboutus.jpeg"
+          src="/images/planner-orange.jpg"
           alt={t("story.imageAlt")}
           fill
           priority
@@ -70,7 +70,7 @@ function PhotoMosaic() {
       </div>
       <div className="relative order-first col-span-2 aspect-video overflow-hidden rounded-4xl bg-sand md:order-none md:col-span-1 md:aspect-auto">
         <Image
-          src="/images/roller-bottles-row.jpg"
+          src="/images/mug.jpg"
           alt=""
           fill
           priority
@@ -80,7 +80,7 @@ function PhotoMosaic() {
       </div>
       <div className="relative aspect-4/5 overflow-hidden rounded-4xl bg-sand md:aspect-auto">
         <Image
-          src="/images/dropper-lavender.jpg"
+          src="/images/planner-navy.jpg"
           alt=""
           fill
           sizes="(max-width: 768px) 50vw, 25vw"
