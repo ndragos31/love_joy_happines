@@ -11,7 +11,7 @@
   },
   "home": {
     "hero": {
-      "tagline": "Labels, essential oil bags, flyers, car stickers, and personalized products that spread love and happiness",
+      "tagline": "Labels, flyers, car stickers, and personalized products that spread love and happiness",
       "eyebrow": "Labels, flyers and personalized prints",
       "heading": "Small details that spread <accent>love and joy</accent>",
       "exploreCollection": "Explore the collection",
@@ -224,7 +224,7 @@
         "heading": "Our story",
         "p1": "Love Joy Happiness was born in 2025 from a desire to bring color and personality to people's lives through unique, personalized creations. It all started with a printer and a simple idea: to turn our customers' visions into reality.",
         "lead": "It all started with a printer and a simple idea: to turn our customers' visions into reality.",
-        "imageAlt": "Our products — labels, essential oils, and custom items"
+        "imageAlt": "Our personalized products"
       },
       "timeline": {
         "heading": "How we grew",
@@ -517,7 +517,7 @@
       "keywords": "stickers, banners, products, love, joy, happiness, e-commerce"
     },
     "home": { "title": "Love Joy Happiness | Home", "description": "Discover our collection of personalized products that bring love, joy, and happiness to your life." },
-    "products": { "title": "Products | Love Joy Happiness", "description": "Browse all our personalized products: stickers, labels, flyers, bags, essential oil accessories, and more." },
+    "products": { "title": "Products | Love Joy Happiness", "description": "Browse all our personalized products: stickers, labels, flyers, essential oil accessories, and more." },
     "about": { "title": "About Us | Love Joy Happiness", "description": "Learn the Love Joy Happiness story — our mission to bring color and happiness to your life through personalized products." },
     "contact": { "title": "Contact | Love Joy Happiness", "description": "Get in touch with the Love Joy Happiness team for questions, custom orders, or collaborations." },
     "cart": { "title": "Your Cart | Love Joy Happiness", "description": "View the items in your shopping cart and complete your order." },
