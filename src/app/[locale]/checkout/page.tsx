@@ -17,16 +17,8 @@ import {
 import { stripePromise } from "@/lib/stripe";
 import Image from "next/image";
 
-// Promo code config - category-restricted discounts
-const JOY10_EXCLUDED_SLUGS = ["etichete", "flyere"];
-
-const isJoy10Eligible = (item: CartItem) =>
-  !item.product.categories.some((cat) =>
-    JOY10_EXCLUDED_SLUGS.some((slug) => cat.slug.includes(slug))
-  );
-
-const promoCodeConfig: Record<string, { discount: number; filter: (item: CartItem) => boolean }> = {
-  JOY10: { discount: 0.1, filter: isJoy10Eligible },
+const promoCodeDiscounts: Record<string, number> = {
+  JOY10: 0.1,
 };
 
 const inputClassName =
@@ -187,12 +179,12 @@ export default function CheckoutPage() {
   const shipping = getShippingCost();
   
   const calculateDiscount = useCallback((code: string, cartItems: CartItem[]): number => {
-    const config = promoCodeConfig[code.toUpperCase()];
-    if (!config) return 0;
-    const eligibleSubtotal = cartItems
-      .filter(config.filter)
-      .reduce((sum, item) => sum + getItemEffectivePrice(item) * item.quantity, 0);
-    return eligibleSubtotal * config.discount;
+    const discountRate = promoCodeDiscounts[code.toUpperCase()];
+    if (!discountRate) return 0;
+    return (
+      cartItems.reduce((sum, item) => sum + getItemEffectivePrice(item) * item.quantity, 0) *
+      discountRate
+    );
   }, []);
 
   const discount = appliedPromoCode ? calculateDiscount(appliedPromoCode, items) : 0;
@@ -225,9 +217,7 @@ export default function CheckoutPage() {
     }
 
     // Validate the promo code
-    const config = promoCodeConfig[code];
-    const hasEligibleItems = config ? items.some(config.filter) : false;
-    if (config && hasEligibleItems) {
+    if (promoCodeDiscounts[code]) {
       setAppliedPromoCode(code);
       setPromoCode("");
       setPromoCodeError("");
